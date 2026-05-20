@@ -1,3 +1,2 @@
 This project is a backend-based Todo Application developed using Node.js and Express.js, designed to perform complete CRUD (Create, Read, Update, Delete) operations on todos. The application allows users to create new todos by providing details such as title and description, fetch all existing todos or retrieve a specific todo using its unique ID, update todo details, and delete todos when no longer needed.
-
 The project follows RESTful API principles and demonstrates how backend systems interact through APIs. It also showcases essential backend development concepts such as routing, request handling, database operations, and error handling.
